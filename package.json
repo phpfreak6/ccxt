@@ -8,7 +8,7 @@
     "url": "https://github.com/kroitor/ccxt.git"
   },
   "scripts": {
-    "build": "npm run export-markets && npm run mdrst && npm run transpile && npm run update-badges && npm run vss && npm run babel",
+    "build": "node init && npm run export-markets && npm run mdrst && npm run transpile && npm run update-badges && npm run vss && npm run babel",
     "test": "npm run build && nyc --reporter=html --reporter=text ./test.sh",
     "fasttest": "node test --es6",
     "coveralls": "nyc report --reporter=text-lcov | coveralls",

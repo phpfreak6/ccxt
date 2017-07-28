@@ -1,5 +1,7 @@
 # coding=utf-8
 
+import utils.transport
+import utils.session
 markets = [
     '_1broker',
     '_1btcxe',
