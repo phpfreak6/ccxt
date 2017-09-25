@@ -28,3 +28,4 @@ ccxt.sublime-workspace
 .idea
 yarn.lock
 keys.local.json
+config.bat
